@@ -6,7 +6,7 @@
     flex-direction: column;
     justify-content: center;
     gap: 24px;
-    border-radius: 12px;
+    border-radius: 16px;
     background: var(--color-grey-800, #1F1F1F);
     margin: 120px auto;
 }
@@ -72,6 +72,14 @@ h1{
     color: aliceblue;
     font-size: 15px;
 }
+.curar:hover{
+    cursor: pointer;
+    width: 195px;
+    border-radius: 12px;
+    background-color: rgb(54, 61, 114);
+    color: aliceblue;
+    font-size: 15px;
+}
 
 .subirnivel{
     width: 195px;
@@ -80,10 +88,25 @@ h1{
     color: aliceblue;
     font-size: 15px;
 }
+.subirnivel:hover{
+    cursor: pointer;
+    width: 195px;
+    border-radius: 12px;
+    background-color: rgb(54, 61, 114);
+    color: aliceblue;
+    font-size: 15px;
+}
 
 .dano{
     border-radius: 12px;
     background-color: rgb(32, 37, 82);
+    color: aliceblue;
+    font-size: 15px;
+}
+.dano:hover{
+    cursor: pointer;
+    border-radius: 12px;
+    background-color: rgb(54, 61, 114);
     color: aliceblue;
     font-size: 15px;
 }
