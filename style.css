@@ -1,0 +1,99 @@
+.container{
+    display: flex;
+    width: 400px;
+    height: 650px;
+    padding: 2px 35px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+    border-radius: 12px;
+    background: var(--color-grey-800, #1F1F1F);
+    margin: 120px auto;
+}
+
+.primeiro{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1{
+    color: rgb(20, 136, 156);
+}
+
+.nivel{
+    color: aliceblue;
+    background-color:rgb(20, 136, 156);
+    border-radius: 12px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    padding: 0px 5px;
+}
+
+.linha{
+    background-color: rgb(20, 136, 156);
+    width: 400px;
+    height: 3px;
+    border-radius: 15px;
+}
+
+.vida{
+    background-color: rgb(32, 37, 82);
+    width: 400px;
+    height: 35px;
+    border-radius: 15px;
+}
+
+.vidaatras{
+    background-color:rgb(20, 136, 156);
+    width: 200px;
+    height: 35px;
+    border-radius: 15px;
+}
+
+.status{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: aliceblue;
+}
+
+.botoes{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.curar{
+    width: 195px;
+    border-radius: 12px;
+    background-color: rgb(32, 37, 82);
+    color: aliceblue;
+    font-size: 15px;
+}
+
+.subirnivel{
+    width: 195px;
+    border-radius: 12px;
+    background-color: rgb(32, 37, 82);
+    color: aliceblue;
+    font-size: 15px;
+}
+
+.dano{
+    border-radius: 12px;
+    background-color: rgb(32, 37, 82);
+    color: aliceblue;
+    font-size: 15px;
+}
+
+.cinza{
+    color: rgb(136, 169, 175);
+}
+.vermelho{
+    color: rgb(231, 64, 114);
+}
+.verde{
+    color: rgb(54, 173, 177);
+}
